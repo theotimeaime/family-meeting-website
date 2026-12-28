@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Family of Hitimana Theoneste</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #090909;
+            color: white;
+            min-height: 100vh;
+        }
+
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 40px 20px;
+            background:
+                radial-gradient(circle at top, #3b2a0b, transparent 45%),
+                #090909;
+        }
+
+        .container {
+            max-width: 850px;
+            width: 100%;
+            animation: appear 1.5s ease;
+        }
+
+        .logo {
+            width: 100px;
+            height: 100px;
+            border: 2px solid #d6ad55;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            color: #d6ad55;
+            font-size: 38px;
+            font-weight: bold;
+            box-shadow: 0 0 30px #d6ad5533;
+        }
+
+        .small-title {
+            color: #d6ad55;
+            letter-spacing: 5px;
+            font-size: 12px;
+            margin-bottom: 18px;
+        }
+
+        h1 {
+            font-size: clamp(30px, 6vw, 58px);
+            line-height: 1.15;
+            margin-bottom: 20px;
+        }
+
+        .gold {
+            color: #d6ad55;
+        }
+
+        .welcome {
+            color: #c4c4c4;
+            line-height: 1.8;
+            max-width: 600px;
+            margin: 0 auto 30px;
+        }
+
+        .motto {
+            color: #d6ad55;
+            letter-spacing: 3px;
+            font-size: 13px;
+            margin-bottom: 35px;
+        }
+
+        .countdown {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-bottom: 35px;
+        }
+
+        .time-box {
+            background: #171717;
+            border: 1px solid #4a391c;
+            border-radius: 12px;
+            padding: 18px;
+            min-width: 85px;
+        }
+
+        .time-box h2 {
+            color: #d6ad55;
+            font-size: 30px;
+        }
+
+        .time-box p {
+            color: #999;
+            font-size: 11px;
+            margin-top: 8px;
+            text-transform: uppercase;
+        }
+
+        .meeting-info {
+            color: #ddd;
+            line-height: 2;
+            margin-bottom: 30px;
+        }
+
+        .join-button {
+            display: inline-block;
+            background: #d6ad55;
+            color: #111;
+            text-decoration: none;
+            padding: 16px 35px;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .join-button:hover {
+            background: white;
+            transform: translateY(-4px);
+            box-shadow: 0 8px 25px #d6ad5544;
+        }
+
+        footer {
+            margin-top: 45px;
+            color: #777;
+            font-size: 12px;
+            line-height: 2;
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 500px) {
+            .time-box {
+                min-width: 70px;
+                padding: 13px;
+            }
+
+            .time-box h2 {
+                font-size: 23px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="hero">
+
+        <main class="container">
+
+            <div class="logo">H</div>
+
+            <p class="small-title">A SPECIAL FAMILY OCCASION</p>
+
+            <h1>
+                FAMILY OF <br>
+                <span class="gold">HITIMANA THEONESTE</span>
+            </h1>
+
+            <p class="welcome">
+                Welcome to our special family gathering.
+                A moment to connect, share our blessings,
+                strengthen our unity and celebrate the
+                beginning of a new year together.
+            </p>
+
+            <p class="motto">
+                ONE FAMILY. ONE LOVE. ONE GOD.
+            </p>
+
+            <h3 class="gold">COUNTDOWN TO OUR GATHERING</h3>
+
+            <div class="countdown">
+
+                <div class="time-box">
+                    <h2 id="days">00</h2>
+                    <p>Days</p>
+                </div>
+
+                <div class="time-box">
+                    <h2 id="hours">00</h2>
+                    <p>Hours</p>
+                </div>
+
+                <div class="time-box">
+                    <h2 id="minutes">00</h2>
+                    <p>Minutes</p>
+                </div>
+
+                <div class="time-box">
+                    <h2 id="seconds">00</h2>
+                    <p>Seconds</p>
+                </div>
+
+            </div>
+
+            <div class="meeting-info">
+                <p>📅 December 31, 2026 – January 1, 2027</p>
+                <p>🕗 Starting at 8:00 AM (Rwanda Time)</p>
+                <p>💻 Online Family Gathering – Google Meet</p>
+            </div>
+
+            <a
+                class="join-button"
+                href="https://meet.google.com/xxi-gwbw-ehj"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                JOIN FAMILY MEETING →
+            </a>
+
+            <footer>
+                <p>Organised by the Family Meeting Team</p>
+                <p>Welcome to 2027 — A Year of Faith, Unity and Prosperity.</p>
+            </footer>
+
+        </main>
+
+    </section>
+
+    <script>
+
+        // Family meeting starting time: Rwanda (UTC+2)
+        const meetingDate = new Date(
+            "2026-12-31T08:00:00+02:00"
+        ).getTime();
+
+        function updateCountdown() {
+
+            const now = new Date().getTime();
+            const difference = meetingDate - now;
+
+            if (difference <= 0) {
+                document.querySelector(".countdown").innerHTML =
+                    "<h2 class='gold'>OUR GATHERING HAS STARTED!</h2>";
+                return;
+            }
+
+            const days = Math.floor(
+                difference / (1000 * 60 * 60 * 24)
+            );
+
+            const hours = Math.floor(
+                (difference % (1000 * 60 * 60 * 24)) /
+                (1000 * 60 * 60)
+            );
+
+            const minutes = Math.floor(
+                (difference % (1000 * 60 * 60)) /
+                (1000 * 60)
+            );
+
+            const seconds = Math.floor(
+                (difference % (1000 * 60)) / 1000
+            );
+
+            document.getElementById("days").textContent = days;
+            document.getElementById("hours").textContent = hours;
+            document.getElementById("minutes").textContent = minutes;
+            document.getElementById("seconds").textContent = seconds;
+        }
+
+        updateCountdown();
+
+        setInterval(updateCountdown, 1000);
+
+    </script>
+
+</body>
+</html>
